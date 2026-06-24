@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+python-telegram-bot==21.*
+httpx
+yfinance
+pandas
+numpy
+scikit-learn
